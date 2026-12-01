@@ -1,10 +1,10 @@
 [versions]
-klibs-gradleplugin = "2.7.2"
+klibs-gradleplugin = "2.9.1"
 kotlin-android-tools = "9.1.0"
-kotlin-dokka = "2.2.0"
-kotlin-version = "2.4.20"
+kotlin-dokka = "2.3.0"
+kotlin-version = "2.4.21"
 lint-detekt = "1.23.8"
-ssh = "0.40.0"
+ssh = "0.41.2"
 
 [libraries]
 android-toolsBuild = { module = "com.android.tools.build:gradle", version.ref = "kotlin-android-tools" }
