@@ -1,5 +1,6 @@
 [versions]
-klibs-gradleplugin = "2.9.1"
+klibs-gradleplugin = "2.15.1"
+klibs-rules = "0.43.1"
 kotlin-android-tools = "9.1.0"
 kotlin-dokka = "2.3.0"
 kotlin-version = "2.5.0"
@@ -16,7 +17,7 @@ lint-detekt-gradle = { module = "io.gitlab.arturbosch.detekt:detekt-gradle-plugi
 ssh = { module = "com.hierynomus:sshj", version.ref = "ssh" }
 
 [plugins]
-klibs-gradle-detekt = { id = "ru.astrainteractive.gradleplugin.detekt", version.ref = "klibs-gradleplugin" }
 klibs-gradle-java-version = { id = "ru.astrainteractive.gradleplugin.java.version", version.ref = "klibs-gradleplugin" }
 klibs-gradle-publication = { id = "ru.astrainteractive.gradleplugin.publication", version.ref = "klibs-gradleplugin" }
+klibs-rules-gradle-detekt = { id = "ru.astrainteractive.klibs.rules.gradle.detekt", version.ref = "klibs-rules" }
 kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin-version" }
