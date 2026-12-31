@@ -1,6 +1,17 @@
-![version](https://img.shields.io/maven-central/v/ru.astrainteractive.ftpplugin/convention?style=flat-square)
+![version](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Freposilite.astrainteractive.ru%2Freleases%2Fru%2Fastrainteractive%2Fftpplugin%2Fconvention%2Fmaven-metadata.xml&style=flat-square&label=reposilite)
 
 ## Gradle Ftp Plugin
+
+```kotlin
+// settings.gradle.kts
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        mavenCentral()
+        maven("https://reposilite.astrainteractive.ru/releases")
+    }
+}
+```
 
 ```toml
 [versions]
